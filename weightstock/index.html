@@ -53,7 +53,7 @@
             <h1 class="page-title">WeightStock</h1>
           </div>
         </div>
-        <p class="app-meta">Effective 1 November 2026, updated 27 November 2026</p>
+        <p class="app-meta">Effective 1 November 2026, updated 29 November 2026</p>
         <div class="app-actions"><a class="btn btn-accent" href="/weightstock/contact/">Contact Support</a></div>
         <nav class="app-siblings" aria-label="WeightStock pages"><a class="app-sibling" href="/weightstock/about/">About The App</a><a class="app-sibling is-current" href="/weightstock/">Privacy Policy</a><a class="app-sibling" href="/weightstock/contact/">Contact & Support</a></nav>
 
@@ -93,7 +93,7 @@
 <h2>Overview</h2>
 <p class="lede">WeightStock is a weight tracker for iPhone, iPad and Apple Watch. It has no accounts, no sign-in and no servers of its own: your readings, notes and goal are stored on your device and never come to me.</p>
   <div class="card">
-    <p>WeightStock never sends your weight or health data anywhere. The only third party that can receive any data from the app is <strong>Google AdMob</strong>, which serves the one banner ad that keeps the free version free; it receives no health or weight data. The app never asks to track you and asks for non-personalised ads, but Google's software still uses an identifier Google keeps for this app on this device, for limiting how often an ad is shown and for preventing fraud (see Advertising below). If you buy the optional WeightStock Pro purchase, or are in its free trial, the app requests no ads.</p>
+    <p>WeightStock never sends your weight or health data anywhere. The only third party that can receive any data from the app is <strong>Google AdMob</strong>, which serves the one banner ad that keeps the free version free; it receives no health or weight data. The free version asks you once, with Apple's tracking prompt, whether it may track you (unless iOS already has your answer, or you have turned off Allow Apps to Request to Track, in which case iOS answers no without showing it). If you allow it, the ad can be personalised, which Apple counts as tracking; if you don't, or haven't answered, the ad is non-personalised, and Google's software still uses an identifier Google keeps for this app on this device, for limiting how often an ad is shown and for preventing fraud (see Advertising below). The app works the same either way, and you can change your answer in iOS Settings. If you buy the optional WeightStock Pro purchase, or are in its free trial, the app requests no ads and never shows the prompt.</p>
   </div>
 </section>
 <section class="legal-sec" id="contact-and-support">
@@ -148,15 +148,24 @@
 </section>
 <section class="legal-sec" id="advertising-google-admob">
 <h2>Advertising (Google AdMob)</h2>
-<p>The free version shows one banner ad, served by Google AdMob, a service of Google LLC, from the moment the introduction closes. WeightStock Pro, or its free trial, removes it. The app asks for non-personalised ads, never shows Apple's tracking prompt, does not ask iOS for your advertising identifier (IDFA), and turns off Google's publisher first-party identifier (which Google would otherwise use to relate ad activity across one publisher's apps). Google's software in the app still collects some information, as its own privacy manifest in the app lists. To serve and measure the ad, it may collect:</p>
+<p>The free version shows one banner ad, served by Google AdMob, a service of Google LLC. WeightStock Pro, or its free trial, removes it, and then the app requests no ads and never shows Apple's tracking prompt.</p>
+  <p>In the free version, once the introduction has closed and the App Store has confirmed you have neither Pro nor the trial, the app first lets Google's consent step run (its form appears only where Google requires it, see below). It then asks you once, with Apple's App Tracking Transparency prompt, whether it may track you, and only then requests the banner. If iOS already has your answer, or you have turned off Allow Apps to Request to Track in iOS Settings, iOS does not show the prompt and the app uses that answer. The prompt explains: "This lets Google show ads that are more relevant to you in the free version. Your weight and health data are never shared for ads." Nothing about the prompt waits on a timer or on how long the app has been installed, and once iOS has your answer, the app does not ask again.</p>
+  <ul>
+    <li><strong>If you allow tracking</strong>, the ad request is personalised: Google may use your device's advertising identifier (IDFA) to choose ads more relevant to you, to measure them and to link this with information about you from other companies' apps and websites. Apple counts this as tracking.</li>
+    <li><strong>If you don't allow tracking, or haven't answered</strong> (including when tracking is turned off or restricted on your device), the app never gets your advertising identifier and every ad request is marked non-personalised. You see the same banner, chosen without a profile of you.</li>
+  </ul>
+  <p>Nothing in the app is locked behind your answer, and it works the same either way. You can change your answer at any time in iOS Settings › Privacy &amp; Security › Tracking; About The Ad in the app says so too.</p>
+  <p>Either way, Google's software in the app collects some information, as its own privacy manifest in the app lists. To serve and measure the ad, it may collect:</p>
   <ul>
     <li>IP address, and an approximate, city-level location derived from it;</li>
+    <li>your device's advertising identifier, only if you allow tracking;</li>
     <li>an identifier Google uses for this app on this device, which Google uses even for non-personalised ads to limit how often an ad is shown (frequency capping) and to prevent fraud and abuse;</li>
     <li>advertising data and how the ad is interacted with;</li>
     <li>device model, operating system version and language;</li>
     <li>diagnostic, crash and performance information about ad delivery.</li>
   </ul>
-  <p>Google uses this to choose and measure ads, to limit repeats and to detect fraud and invalid traffic. I do not combine it with anything of mine, and the app has none of its own to combine it with. How Google handles it is described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Your readings, notes and Apple Health data are never given to the ad software.</p>
+  <p>Google uses this to choose and measure ads, to limit repeats and to detect fraud and invalid traffic, and, only if you allow tracking, to personalise the ads you see. Google may share it with its advertising partners. I do not combine it with anything of mine, and the app has none of its own to combine it with. How Google handles it is described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+  <p>Whatever you answer, your weight, body fat, readings, notes, tags, goal, height and Apple Health data are never given to Google, the ad software or anyone else, and the app has no code that could send them for ads.</p>
   <p>In the European Economic Area, the United Kingdom and Switzerland, Google's consent form is shown before any ad is requested, and you can reopen it at any time from the "Privacy choices" button in the app's Settings, under WeightStock Pro. The app also includes Apple's SKAdNetwork identifiers, which let ad networks count installs that came from an ad without identifying you.</p>
   <p>Ads are limited to Google's General content rating. "About the ad" in Settings, under WeightStock Pro, explains in the app what chooses the ad, and its "Report an ad" button opens an email to me so I can have an offensive or unsuitable ad blocked. You can also report an ad to Google from the small AdChoices icon in its corner.</p>
 </section>
@@ -178,7 +187,7 @@
 </section>
 <section class="legal-sec" id="your-choices-and-rights">
 <h2>Your choices and rights</h2>
-<p>You control your data directly: edit or delete any reading in Settings › Data › All Readings, back up or export everything, restore an automatic backup, erase all data in Settings, turn saving to Apple Health, and the notes and tags that can go with it, on or off, turn off settings sync, remove Apple Health access in the Health app, or delete the app. In the EEA, the UK and Switzerland the "Privacy choices" button reopens Google's consent form. For data processed by Google AdMob, you can exercise your rights with Google as described in its privacy policy. If you live in a region with data protection rights such as access, correction or deletion, write to me at the address above and I will help.</p>
+<p>You control your data directly: change whether the free version's ad may track you in iOS Settings › Privacy &amp; Security › Tracking, edit or delete any reading in Settings › Data › All Readings, back up or export everything, restore an automatic backup, erase all data in Settings, turn saving to Apple Health, and the notes and tags that can go with it, on or off, turn off settings sync, remove Apple Health access in the Health app, or delete the app. In the EEA, the UK and Switzerland the "Privacy choices" button reopens Google's consent form. For data processed by Google AdMob, you can exercise your rights with Google as described in its privacy policy. If you live in a region with data protection rights such as access, correction or deletion, write to me at the address above and I will help.</p>
 </section>
 <section class="legal-sec" id="security-and-retention">
 <h2>Security and retention</h2>
